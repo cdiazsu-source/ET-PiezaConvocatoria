@@ -115,6 +115,8 @@ ${banner}`,
   /* ── 2 · Azul institucional: póster centrado ─────────────────────── */
   if (n === 2) {
     const qs = S ? 190 : 140;
+    const saludo = asset(root, 'mascota-saludo', ['png', 'webp', 'svg']);
+    const masc2 = saludo ? `<img class="masc-img" src="${saludo}" alt="UiFCito, mascota de la unidad, saludando">` : slotMascota;
     return {
       fonts: 'family=Ancizar+Sans:ital,wght@0,400;0,500;0,700;0,800;1,700',
       css: comun + `
@@ -130,14 +132,15 @@ h1{margin:0;font-weight:800;font-size:${S ? 124 : 100}px;line-height:.9;letter-s
 .sub{font-weight:700;font-style:italic;font-size:${S ? 48 : 38}px;color:#F7C531;line-height:1}
 .stage{position:relative;flex:1;min-height:0;align-self:stretch;display:flex;justify-content:center}
 .sol{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:${S ? 760 : 560}px;height:${S ? 760 : 560}px;max-height:100%;aspect-ratio:1;border-radius:50%;background:#F7C531;box-shadow:0 0 0 ${S ? 26 : 20}px rgba(247,197,49,.18)}
-.masc{position:relative;width:${S ? 560 : 400}px;display:flex;margin-top:${S ? 20 : 10}px}
+.masc{position:absolute;inset:${S ? '30px 0 0' : '16px 0 0'};display:flex}
+.masc .masc-img{object-position:center bottom;filter:drop-shadow(0 14px 24px rgba(0,0,60,.35))}
 .masc .ph{border-color:#000066;color:#000066;background:rgba(255,255,255,.35);border-radius:40px 40px 0 0;border-bottom:none}
 .badge{position:absolute;left:${S ? 10 : 0}px;top:${S ? 30 : 14}px;width:${S ? 230 : 180}px;height:${S ? 230 : 180}px;border-radius:50%;background:#3ED3FF;color:#000066;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);box-shadow:0 10px 30px rgba(0,0,60,.3)}
 .badge b{font-weight:800;font-size:${S ? 120 : 92}px;line-height:.8}
 .badge span{font-weight:800;font-size:${S ? 24 : 19}px;line-height:1.05}
-.perfiles{position:absolute;right:0;top:${S ? 40 : 20}px;display:flex;flex-direction:column;align-items:flex-end;gap:8px;max-width:${S ? 300 : 260}px}
-.perfiles small{font-weight:800;font-size:${S ? 18 : 15}px;color:#3ED3FF;margin-bottom:2px}
-.perfiles span{background:#fff;color:#000066;font-weight:800;font-size:${S ? 21 : 17}px;padding:${S ? '7px 16px' : '5px 14px'};border-radius:999px;text-align:right;line-height:1.15}
+.perfiles{align-self:stretch;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:${S ? 10 : 8}px}
+.perfiles small{flex-basis:100%;font-weight:800;font-size:${S ? 20 : 16}px;color:#3ED3FF}
+.perfiles span{background:#fff;color:#000066;font-weight:800;font-size:${S ? 21 : 17}px;padding:${S ? '7px 16px' : '5px 14px'};border-radius:999px;line-height:1.15;white-space:nowrap}
 .card{align-self:stretch;background:#fff;color:#000066;border-radius:32px;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:${S ? 24 : 18}px;padding:${S ? '22px 26px 22px 34px' : '14px 18px 14px 28px'};text-align:left}
 .card small{font-weight:700;font-size:${S ? 20 : 17}px;color:#1D1DA5}
 .card strong{display:block;font-weight:800;font-size:${S ? 52 : 42}px;line-height:1}
@@ -160,10 +163,10 @@ ${[140, 400, 660, 920].map((x) => `<path vector-effect="non-scaling-stroke" d="M
 <div class="sub">como estudiante auxiliar</div>
 <div class="stage">
   <div class="sol"></div>
-  <div class="masc">${slotMascota}</div>
+  <div class="masc">${masc2}</div>
   <div class="badge"><b>${total}</b><span>convocatorias<br>abiertas</span></div>
-  <div class="perfiles"><small>Perfiles que buscamos</small>${perfiles.map((p) => `<span>${p}</span>`).join('')}</div>
 </div>
+<div class="perfiles"><small>Perfiles que buscamos</small>${perfiles.map((p) => `<span>${p}</span>`).join('')}</div>
 <div class="card"><div><small>Cierre de la convocatoria</small><strong>${meta.cierreFecha} <span>${meta.cierreHora}</span></strong><em>${meta.correo}</em></div><p>Escanea para postularte</p><div class="qrb">${slotQr}</div></div>
 <div class="cta">${accion} para ver las convocatorias <i>›››</i></div>
 </div>

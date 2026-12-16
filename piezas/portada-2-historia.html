@@ -33,14 +33,15 @@ h1{margin:0;font-weight:800;font-size:124px;line-height:.9;letter-spacing:-3px;t
 .sub{font-weight:700;font-style:italic;font-size:48px;color:#F7C531;line-height:1}
 .stage{position:relative;flex:1;min-height:0;align-self:stretch;display:flex;justify-content:center}
 .sol{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:760px;height:760px;max-height:100%;aspect-ratio:1;border-radius:50%;background:#F7C531;box-shadow:0 0 0 26px rgba(247,197,49,.18)}
-.masc{position:relative;width:560px;display:flex;margin-top:20px}
+.masc{position:absolute;inset:30px 0 0;display:flex}
+.masc .masc-img{object-position:center bottom;filter:drop-shadow(0 14px 24px rgba(0,0,60,.35))}
 .masc .ph{border-color:#000066;color:#000066;background:rgba(255,255,255,.35);border-radius:40px 40px 0 0;border-bottom:none}
 .badge{position:absolute;left:10px;top:30px;width:230px;height:230px;border-radius:50%;background:#3ED3FF;color:#000066;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);box-shadow:0 10px 30px rgba(0,0,60,.3)}
 .badge b{font-weight:800;font-size:120px;line-height:.8}
 .badge span{font-weight:800;font-size:24px;line-height:1.05}
-.perfiles{position:absolute;right:0;top:40px;display:flex;flex-direction:column;align-items:flex-end;gap:8px;max-width:300px}
-.perfiles small{font-weight:800;font-size:18px;color:#3ED3FF;margin-bottom:2px}
-.perfiles span{background:#fff;color:#000066;font-weight:800;font-size:21px;padding:7px 16px;border-radius:999px;text-align:right;line-height:1.15}
+.perfiles{align-self:stretch;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px}
+.perfiles small{flex-basis:100%;font-weight:800;font-size:20px;color:#3ED3FF}
+.perfiles span{background:#fff;color:#000066;font-weight:800;font-size:21px;padding:7px 16px;border-radius:999px;line-height:1.15;white-space:nowrap}
 .card{align-self:stretch;background:#fff;color:#000066;border-radius:32px;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:24px;padding:22px 26px 22px 34px;text-align:left}
 .card small{font-weight:700;font-size:20px;color:#1D1DA5}
 .card strong{display:block;font-weight:800;font-size:52px;line-height:1}
@@ -67,10 +68,10 @@ h1{margin:0;font-weight:800;font-size:124px;line-height:.9;letter-spacing:-3px;t
 <div class="sub">como estudiante auxiliar</div>
 <div class="stage">
   <div class="sol"></div>
-  <div class="masc"><img class="masc-img" src="../assets/mascota.svg" alt="Mascota de la unidad"></div>
+  <div class="masc"><img class="masc-img" src="../assets/mascota-saludo.png" alt="UiFCito, mascota de la unidad, saludando"></div>
   <div class="badge"><b>7</b><span>convocatorias<br>abiertas</span></div>
-  <div class="perfiles"><small>Perfiles que buscamos</small><span>Ciencias Económicas</span><span>Ciencias</span><span>Ingeniería de Sistemas y Computación</span><span>Artes · preferiblemente diseño</span><span>Contaduría Pública</span></div>
 </div>
+<div class="perfiles"><small>Perfiles que buscamos</small><span>Ciencias Económicas</span><span>Ciencias</span><span>Ingeniería de Sistemas y Computación</span><span>Artes · preferiblemente diseño</span><span>Contaduría Pública</span></div>
 <div class="card"><div><small>Cierre de la convocatoria</small><strong>18/1/2027 <span>2:00:00 p. m.</span></strong><em>uniic_bog@unal.edu.co</em></div><p>Escanea para postularte</p><div class="qrb"><img src="../assets/qr.svg" alt="Código QR" style="width:100%;height:100%;object-fit:contain"></div></div>
 <div class="cta">Toca para ver las convocatorias <i>›››</i></div>
 </div>

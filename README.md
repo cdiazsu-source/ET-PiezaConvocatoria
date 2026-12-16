@@ -24,6 +24,7 @@ npm run build
 ## Mascota y QR
 
 - `assets/mascota.svg`: UiFCito, mascota de la unidad (versión frontal tomada de [2026-2s-ET-ApoyosAcademicos](https://github.com/cdiazsu-source/2026-2s-ET-ApoyosAcademicos), `assets/uifcito-cartelera.svg`).
+- `assets/mascota-saludo.png`: UiFCito saludando (cuerpo entero), usado solo en la portada de la opción 2. Recortado y reducido a 1400 px desde el original de 10246 px.
 - `assets/qr.svg`: QR al formulario de postulación https://forms.gle/z6R78LoQTadxkHQF6 (generado en local con `segno`, corrección de errores H).
 
 Para cambiarlos, reemplaza esos archivos (también se aceptan `mascota.png`/`.webp` y `qr.png`/`.webp`) y regenera con `npm run build`. Si faltan, las portadas muestran un espacio reservado.
