@@ -102,7 +102,7 @@ h1 em{font-style:normal;color:#7CC4FF}
   <div class="col">
     <div class="cel num"><b>${total}</b><span>convocatorias<br>abiertas</span></div>
     <div class="cel perf"><small>Perfiles que buscamos</small><ol>${perfiles.map((p) => `<li>${p}</li>`).join('')}</ol></div>
-    <div class="cel qr"><div class="box">${slotQr}</div><p>Escanea para ver las convocatorias</p></div>
+    <div class="cel qr"><div class="box">${slotQr}</div><p>Escanea para postularte</p></div>
   </div>
 </div>
 <div class="cierre"><div><small>Cierre</small><strong>${meta.cierreFecha} <span>${meta.cierreHora}</span></strong></div><div class="mail"><small>Correo</small>${meta.correo}</div></div>
@@ -164,7 +164,7 @@ ${[140, 400, 660, 920].map((x) => `<path vector-effect="non-scaling-stroke" d="M
   <div class="badge"><b>${total}</b><span>convocatorias<br>abiertas</span></div>
   <div class="perfiles"><small>Perfiles que buscamos</small>${perfiles.map((p) => `<span>${p}</span>`).join('')}</div>
 </div>
-<div class="card"><div><small>Cierre de la convocatoria</small><strong>${meta.cierreFecha} <span>${meta.cierreHora}</span></strong><em>${meta.correo}</em></div><p>Escanea para ver las convocatorias</p><div class="qrb">${slotQr}</div></div>
+<div class="card"><div><small>Cierre de la convocatoria</small><strong>${meta.cierreFecha} <span>${meta.cierreHora}</span></strong><em>${meta.correo}</em></div><p>Escanea para postularte</p><div class="qrb">${slotQr}</div></div>
 <div class="cta">${accion} para ver las convocatorias <i>›››</i></div>
 </div>
 ${banner}`,
@@ -227,7 +227,7 @@ h1 em{font-style:normal;color:#FFB400}
 </div>
 <div class="fila">
   <div class="cierre"><small>Cierre de la convocatoria</small><strong>${meta.cierreFecha} <span>${meta.cierreHora}</span></strong><em>${meta.correo}</em></div>
-  <div class="qr"><div class="qrb">${slotQr}</div><p>Escanea para ver las convocatorias</p></div>
+  <div class="qr"><div class="qrb">${slotQr}</div><p>Escanea para postularte</p></div>
 </div>
 <div class="cta"><span>${accion} para ver las convocatorias</span><i>→</i></div>
 </div>

@@ -23,10 +23,10 @@ npm run build
 
 ## Mascota y QR
 
-Las portadas dejan dos espacios reservados (recuadros punteados). Para llenarlos, guarda los archivos en `assets/` y regenera con `npm run build`:
+- `assets/mascota.svg`: UiFCito, mascota de la unidad (versión frontal tomada de [2026-2s-ET-ApoyosAcademicos](https://github.com/cdiazsu-source/2026-2s-ET-ApoyosAcademicos), `assets/uifcito-cartelera.svg`).
+- `assets/qr.svg`: QR al formulario de postulación https://forms.gle/z6R78LoQTadxkHQF6 (generado en local con `segno`, corrección de errores H).
 
-- `assets/mascota.png` (o `.webp` / `.svg`, idealmente con fondo transparente).
-- `assets/qr.png` (o `.svg` / `.webp`).
+Para cambiarlos, reemplaza esos archivos (también se aceptan `mascota.png`/`.webp` y `qr.png`/`.webp`) y regenera con `npm run build`. Si faltan, las portadas muestran un espacio reservado.
 
 ## Exportar a PNG
 
