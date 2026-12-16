@@ -13,59 +13,44 @@ html,body{margin:0;background:#d9dee8}
 #pieza{position:relative;width:1080px;height:1920px;overflow:hidden;display:flex;flex-direction:column}
 .banner{display:block;width:100%;height:auto}
 
-.wrap{position:relative;flex:1;display:flex;flex-direction:column;padding:64px 60px 44px;gap:34px;min-height:0}
-.top{display:flex;justify-content:space-between;align-items:center}
-.top img{width:280px;height:auto;display:block}
-.hero{flex:1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:28px;min-height:0}
-.txt{display:flex;flex-direction:column;justify-content:center;gap:26px}
-.num{display:flex;align-items:center;gap:22px}
-.num b{line-height:.8}
-.num span{line-height:1.08}
-.mascota{position:relative;min-height:0;display:flex}
-.ph{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;border:3px dashed;border-radius:28px;padding:16px}
+.wrap{position:relative;flex:1;display:flex;flex-direction:column;min-height:0}
+.ph{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;border:3px dashed;padding:16px}
 .ph b{font-size:24px}
 .ph small{font-size:15px;opacity:.8}
-.perfiles{display:flex;flex-direction:column;gap:14px}
-.perfiles>small{font-size:17px;letter-spacing:2.5px;text-transform:uppercase}
-.chips{display:flex;flex-wrap:wrap;gap:12px}
-.chips span{font-size:23px;padding:9px 20px;line-height:1.15}
-.pie{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px}
-.cierre{display:flex;flex-direction:column;justify-content:center;gap:6px;padding:24px 30px}
-.cierre small{font-size:16px;letter-spacing:2.5px;text-transform:uppercase}
-.cierre strong{font-size:56px;line-height:1;letter-spacing:-1px}
-.cierre strong span{font-size:.55em;letter-spacing:0;white-space:nowrap}
-.cierre em{font-style:normal;font-size:21px}
-.qr{display:flex;align-items:center;gap:18px;padding:20px}
-.qr .box{width:210px;height:210px;display:flex;flex-shrink:0}
-.qr .box .ph{border-radius:12px;border-width:3px}
-.qr .box .ph b{font-size:40px}
-.qr p{margin:0;width:150px;font-size:20px;line-height:1.25}
-.cta{display:flex;align-items:center;justify-content:center;gap:16px;padding:20px;font-size:30px}
-.cta i{font-style:normal;display:inline-flex;gap:2px;letter-spacing:-6px}
+.qrph b{font-size:40px}
+.masc-img{width:100%;height:100%;object-fit:contain;object-position:bottom}
 .base{position:relative;background:#fff;padding:22px 0}
 
-#pieza{background:linear-gradient(170deg,#0B45C9 0%,#0A2E9C 50%,#06196B 100%);font-family:'Ancizar Sans',Arial,Helvetica,sans-serif;color:#fff}
+#pieza{background:linear-gradient(170deg,#0B45C9 0%,#0A2E9C 55%,#06196B 100%);font-family:'Ancizar Sans',Arial,Helvetica,sans-serif;color:#fff}
 .lines{position:absolute;inset:0;width:100%;height:100%}
-.top span{background:#F7C531;color:#000066;font-weight:800;font-size:28px;padding:10px 28px;border-radius:999px;display:flex;align-items:center;gap:10px}
-.top span:before{content:"";width:12px;height:12px;border-radius:50%;background:#1F8A4C;box-shadow:0 0 0 4px rgba(31,138,76,.25)}
-.kicker{font-weight:700;font-size:24px;color:#3ED3FF}
-h1{margin:0;font-weight:800;font-size:116px;line-height:.9;letter-spacing:-3px;text-transform:uppercase}
-h1 em{font-style:italic;color:#F7C531;text-transform:none;font-weight:700;display:block;font-size:.62em;letter-spacing:-1px;margin-top:8px}
-.sub{font-weight:500;font-size:28px;line-height:1.35;max-width:540px}
-.num b{font-weight:800;font-size:190px;color:#F7C531;letter-spacing:-6px}
-.num span{font-weight:800;font-size:40px}
-.ph{border-color:rgba(255,255,255,.6);color:#fff;background:rgba(255,255,255,.08);border-radius:36px}
-.perfiles>small{font-weight:800;color:#3ED3FF;letter-spacing:2px}
-.chips span{background:#fff;color:#000066;font-weight:800;border-radius:999px}
-.cierre{background:#F7C531;color:#000066;border-radius:28px}
-.cierre small{font-weight:800;letter-spacing:1px;text-transform:none;font-size:21px}
-.cierre strong{font-weight:800}
-.cierre em{font-weight:700}
-.qr{background:#fff;color:#000066;border-radius:28px}
-.qr .box .ph{border-color:#3ED3FF;color:#000066;background:#EEF6FF}
-.qr p{font-weight:800}
-.cta{background:#3ED3FF;color:#000066;font-weight:800;border-radius:999px}
-.cta i{color:#0B45C9;font-size:1.2em}
+.wrap{padding:60px 60px 44px;gap:26px;align-items:center;text-align:center}
+.top{align-self:stretch;display:flex;justify-content:space-between;align-items:center}
+.top img{width:280px;height:auto;display:block}
+.pill{background:#F7C531;color:#000066;font-weight:800;font-size:28px;padding:10px 26px;border-radius:999px;display:flex;align-items:center;gap:10px}
+.pill:before{content:"";width:12px;height:12px;border-radius:50%;background:#1F8A4C;box-shadow:0 0 0 4px rgba(31,138,76,.25)}
+.kicker{font-weight:700;font-size:26px;color:#3ED3FF}
+h1{margin:0;font-weight:800;font-size:124px;line-height:.9;letter-spacing:-3px;text-transform:uppercase}
+.sub{font-weight:700;font-style:italic;font-size:48px;color:#F7C531;line-height:1}
+.stage{position:relative;flex:1;min-height:0;align-self:stretch;display:flex;justify-content:center}
+.sol{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:760px;height:760px;max-height:100%;aspect-ratio:1;border-radius:50%;background:#F7C531;box-shadow:0 0 0 26px rgba(247,197,49,.18)}
+.masc{position:relative;width:560px;display:flex;margin-top:20px}
+.masc .ph{border-color:#000066;color:#000066;background:rgba(255,255,255,.35);border-radius:40px 40px 0 0;border-bottom:none}
+.badge{position:absolute;left:10px;top:30px;width:230px;height:230px;border-radius:50%;background:#3ED3FF;color:#000066;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);box-shadow:0 10px 30px rgba(0,0,60,.3)}
+.badge b{font-weight:800;font-size:120px;line-height:.8}
+.badge span{font-weight:800;font-size:24px;line-height:1.05}
+.perfiles{position:absolute;right:0;top:40px;display:flex;flex-direction:column;align-items:flex-end;gap:8px;max-width:300px}
+.perfiles small{font-weight:800;font-size:18px;color:#3ED3FF;margin-bottom:2px}
+.perfiles span{background:#fff;color:#000066;font-weight:800;font-size:21px;padding:7px 16px;border-radius:999px;text-align:right;line-height:1.15}
+.card{align-self:stretch;background:#fff;color:#000066;border-radius:32px;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:24px;padding:22px 26px 22px 34px;text-align:left}
+.card small{font-weight:700;font-size:20px;color:#1D1DA5}
+.card strong{display:block;font-weight:800;font-size:52px;line-height:1}
+.card strong span{font-size:.62em;font-weight:700}
+.card em{display:block;font-style:normal;font-weight:700;font-size:22px;color:#1D1DA5;margin-top:4px}
+.card p{margin:0;width:130px;font-weight:800;font-size:20px;line-height:1.15;text-align:right}
+.qrb{width:190px;height:190px;display:flex}
+.qrb .ph{border-color:#3ED3FF;color:#000066;background:#EEF6FF;border-radius:14px;padding:4px}
+.cta{background:#3ED3FF;color:#000066;font-weight:800;font-size:32px;padding:18px 44px;border-radius:999px;display:flex;gap:14px;align-items:center}
+.cta i{font-style:normal;color:#0B45C9;letter-spacing:-4px;font-size:1.2em}
 
 </style>
 </head>
@@ -76,18 +61,17 @@ h1 em{font-style:italic;color:#F7C531;text-transform:none;font-weight:700;displa
 <path vector-effect="non-scaling-stroke" d="M140 -20 Q 100 480 160 960 T 140 1940"/><path vector-effect="non-scaling-stroke" d="M400 -20 Q 360 480 420 960 T 400 1940"/><path vector-effect="non-scaling-stroke" d="M660 -20 Q 620 480 680 960 T 660 1940"/><path vector-effect="non-scaling-stroke" d="M920 -20 Q 880 480 940 960 T 920 1940"/>
 </svg>
 <div class="wrap">
-<div class="top"><img src="../assets/logo-uifce-blanco.webp" alt="UiFCE Coordinación"><span>Convocatoria abierta</span></div>
-<div class="hero"><div class="txt">
-  <div class="kicker">Convocatoria pregrado · Facultad de Ciencias Económicas</div>
-  <h1>Únete a nuestro semestre<em>como estudiante auxiliar</em></h1>
-  <div class="sub">Buscamos estudiantes auxiliares de pregrado de la Universidad Nacional de Colombia.</div>
-  <div class="num"><b>7</b><span>convocatorias<br>abiertas</span></div>
-</div><div class="mascota"><div class="ph"><svg viewBox="0 0 24 24" width="76" height="76" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><b>Espacio para la mascota</b><small>Reemplazar por assets/mascota.png</small></div></div></div>
-<div class="perfiles"><small>Perfiles que buscamos</small><div class="chips"><span>Ciencias Económicas</span><span>Ciencias</span><span>Ingeniería de Sistemas y Computación</span><span>Artes · preferiblemente diseño</span><span>Contaduría Pública</span></div></div>
-<div class="pie">
-  <div class="cierre"><small>Cierre de la convocatoria</small><strong>18/1/2027 <span>2:00:00 p. m.</span></strong><em>uniic_bog@unal.edu.co</em></div>
-  <div class="qr"><div class="box"><div class="ph"><b>QR</b><small>assets/qr.png</small></div></div><p>Escanea para ver las convocatorias</p></div>
+<div class="top"><img src="../assets/logo-uifce-blanco.webp" alt="UiFCE Coordinación"><span class="pill">Convocatoria abierta</span></div>
+<div class="kicker">Convocatoria pregrado · Facultad de Ciencias Económicas</div>
+<h1>Únete a nuestro<br>equipo</h1>
+<div class="sub">como estudiante auxiliar</div>
+<div class="stage">
+  <div class="sol"></div>
+  <div class="masc"><div class="ph"><svg viewBox="0 0 24 24" width="76" height="76" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><b>Espacio para la mascota</b><small>Reemplazar por assets/mascota.png</small></div></div>
+  <div class="badge"><b>7</b><span>convocatorias<br>abiertas</span></div>
+  <div class="perfiles"><small>Perfiles que buscamos</small><span>Ciencias Económicas</span><span>Ciencias</span><span>Ingeniería de Sistemas y Computación</span><span>Artes · preferiblemente diseño</span><span>Contaduría Pública</span></div>
 </div>
+<div class="card"><div><small>Cierre de la convocatoria</small><strong>18/1/2027 <span>2:00:00 p. m.</span></strong><em>uniic_bog@unal.edu.co</em></div><p>Escanea para ver las convocatorias</p><div class="qrb"><div class="ph qrph"><b>QR</b><small>assets/qr.png</small></div></div></div>
 <div class="cta">Toca para ver las convocatorias <i>›››</i></div>
 </div>
 <div class="base"><img class="banner" src="../assets/banner-institucional.png" alt="Banner institucional"></div>

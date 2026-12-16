@@ -13,83 +13,82 @@ html,body{margin:0;background:#d9dee8}
 #pieza{position:relative;width:1080px;height:1920px;overflow:hidden;display:flex;flex-direction:column}
 .banner{display:block;width:100%;height:auto}
 
-.wrap{position:relative;flex:1;display:flex;flex-direction:column;padding:64px 60px 44px;gap:34px;min-height:0}
-.top{display:flex;justify-content:space-between;align-items:center}
-.top img{width:280px;height:auto;display:block}
-.hero{flex:1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:28px;min-height:0}
-.txt{display:flex;flex-direction:column;justify-content:center;gap:26px}
-.num{display:flex;align-items:center;gap:22px}
-.num b{line-height:.8}
-.num span{line-height:1.08}
-.mascota{position:relative;min-height:0;display:flex}
-.ph{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;border:3px dashed;border-radius:28px;padding:16px}
+.wrap{position:relative;flex:1;display:flex;flex-direction:column;min-height:0}
+.ph{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;border:3px dashed;padding:16px}
 .ph b{font-size:24px}
 .ph small{font-size:15px;opacity:.8}
-.perfiles{display:flex;flex-direction:column;gap:14px}
-.perfiles>small{font-size:17px;letter-spacing:2.5px;text-transform:uppercase}
-.chips{display:flex;flex-wrap:wrap;gap:12px}
-.chips span{font-size:23px;padding:9px 20px;line-height:1.15}
-.pie{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px}
-.cierre{display:flex;flex-direction:column;justify-content:center;gap:6px;padding:24px 30px}
-.cierre small{font-size:16px;letter-spacing:2.5px;text-transform:uppercase}
-.cierre strong{font-size:56px;line-height:1;letter-spacing:-1px}
-.cierre strong span{font-size:.55em;letter-spacing:0;white-space:nowrap}
-.cierre em{font-style:normal;font-size:21px}
-.qr{display:flex;align-items:center;gap:18px;padding:20px}
-.qr .box{width:210px;height:210px;display:flex;flex-shrink:0}
-.qr .box .ph{border-radius:12px;border-width:3px}
-.qr .box .ph b{font-size:40px}
-.qr p{margin:0;width:150px;font-size:20px;line-height:1.25}
-.cta{display:flex;align-items:center;justify-content:center;gap:16px;padding:20px;font-size:30px}
-.cta i{font-style:normal;display:inline-flex;gap:2px;letter-spacing:-6px}
+.qrph b{font-size:40px}
+.masc-img{width:100%;height:100%;object-fit:contain;object-position:bottom}
 .base{position:relative;background:#fff;padding:22px 0}
 
 #pieza{background-color:#081B45;background-image:linear-gradient(rgba(124,196,255,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(124,196,255,.11) 1px,transparent 1px);background-size:120px 60px;background-position:56px 0;font-family:'Inter',system-ui,sans-serif;color:#fff}
-.mono,.kicker,.perfiles>small,.cierre small,.cierre em{font-family:'JetBrains Mono',monospace}
-.top span{font-family:'Space Grotesk',sans-serif;font-weight:700;background:#1F8A4C;font-size:26px;padding:8px 18px;text-transform:uppercase;letter-spacing:1px;display:flex;align-items:center;gap:10px}
-.top span:before{content:"";width:11px;height:11px;border-radius:50%;background:#B8F5CF;box-shadow:0 0 0 4px rgba(184,245,207,.3)}
-.kicker{font-size:17px;letter-spacing:2.5px;text-transform:uppercase;color:#9ED2FF}
-.fx{font-family:'JetBrains Mono',monospace;font-size:20px;color:#9ED2FF;border:1px solid rgba(158,210,255,.45);background:rgba(8,27,69,.94);padding:10px 16px;align-self:flex-start}
-.fx i{font-style:italic;margin-right:12px}
-h1{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:104px;line-height:.95;letter-spacing:-3px}
+.mono{font-family:'JetBrains Mono',monospace}
+.wrap{padding:60px 56px 0;gap:26px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top img{width:270px;height:auto;display:block}
+.top span{font-size:14px;letter-spacing:1.5px;text-transform:uppercase;color:#9ED2FF}
+.fx{display:flex;height:56px;border:1px solid rgba(158,210,255,.45);background:rgba(8,27,69,.94)}
+.fx b{width:64px;display:flex;align-items:center;justify-content:center;font-style:italic;font-weight:500;color:#9ED2FF;border-right:1px solid rgba(158,210,255,.45);font-size:20px}
+.fx span{display:flex;align-items:center;padding-left:18px;font-size:20px;white-space:nowrap}
+.fx span i{font-style:normal;color:#7CC4FF}
+.titulo{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+h1{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:118px;line-height:.95;letter-spacing:-4px}
 h1 em{font-style:normal;color:#7CC4FF}
-.sub{font-size:26px;line-height:1.35;color:#DCEBFF;max-width:540px}
-.num{align-self:flex-start;border:3px solid #1F8A4C;background:#fff;color:#081B45;padding:14px 26px;position:relative}
-.num:after{content:"";position:absolute;right:-9px;bottom:-9px;width:14px;height:14px;background:#1F8A4C;border:2px solid #081B45}
-.num b{font-family:'Space Grotesk',sans-serif;font-size:120px}
-.num span{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:32px}
-.ph{border-color:rgba(158,210,255,.6);color:#9ED2FF;border-radius:0;background:rgba(8,27,69,.6)}
-.perfiles>small{color:#9ED2FF}
-.chips span{border:1px solid rgba(158,210,255,.6);background:rgba(8,27,69,.92);font-family:'Space Grotesk',sans-serif;font-weight:500}
-.cierre{background:#7CC4FF;color:#081B45}
-.cierre strong{font-family:'Space Grotesk',sans-serif}
-.cierre strong span{font-weight:500}
-.cierre em{font-size:19px}
-.qr{border:1px solid rgba(158,210,255,.6);background:rgba(8,27,69,.94)}
-.qr .box{background:#fff;padding:8px}
-.qr .box .ph{border-color:#9ED2FF;color:#081B45;background:#fff}
-.qr p{font-family:'JetBrains Mono',monospace;font-size:17px;color:#9ED2FF;text-transform:uppercase;letter-spacing:1px}
-.cta{background:#1F8A4C;font-family:'Space Grotesk',sans-serif;font-weight:700;justify-content:space-between;padding-left:26px;padding-right:26px}
-.cta i{font-family:'JetBrains Mono',monospace;letter-spacing:0;font-size:.8em;color:#D9F5E5}
+.abierta{flex-shrink:0;background:#1F8A4C;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:34px;padding:12px 24px;display:flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px}
+.abierta:before{content:"";width:13px;height:13px;border-radius:50%;background:#B8F5CF;box-shadow:0 0 0 5px rgba(184,245,207,.3)}
+.grid{flex:1;min-height:0;display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1fr);grid-template-rows:34px minmax(0,1fr);border:1px solid rgba(158,210,255,.5);background:rgba(8,27,69,.9)}
+.h{display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:13px;color:#9ED2FF;background:rgba(158,210,255,.16);border-right:1px solid rgba(158,210,255,.3);border-bottom:1px solid rgba(158,210,255,.3)}
+.rows{display:flex;flex-direction:column;background:rgba(158,210,255,.08);border-right:1px solid rgba(158,210,255,.3)}
+.rows div{flex:1;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:13px;color:rgba(158,210,255,.7);border-bottom:1px solid rgba(158,210,255,.15)}
+.masc{position:relative;display:flex;margin:18px;outline:3px solid #1F8A4C;outline-offset:6px;background:rgba(31,138,76,.08)}
+.masc:after{content:"";position:absolute;right:-15px;bottom:-15px;width:16px;height:16px;background:#1F8A4C;border:2px solid #081B45}
+.masc .ph{border-color:rgba(158,210,255,.5);color:#9ED2FF;border-radius:0}
+.col{display:flex;flex-direction:column;border-left:1px solid rgba(158,210,255,.3)}
+.cel{border-bottom:1px solid rgba(158,210,255,.3);padding:18px 22px}
+.cel>small{display:block;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:2px;text-transform:uppercase;color:#9ED2FF;margin-bottom:10px}
+.num{display:flex;align-items:center;gap:16px;background:#fff;color:#081B45}
+.num small{display:none}
+.num b{font-family:'Space Grotesk',sans-serif;font-size:118px;line-height:.85}
+.num span{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:30px;line-height:1.1}
+.perf{flex:1;display:flex;flex-direction:column}
+.perf ol{margin:0;padding:0;list-style:none;flex:1;display:flex;flex-direction:column;justify-content:space-around}
+.perf li{display:flex;gap:12px;align-items:baseline;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:23px;line-height:1.2}
+.perf li:before{content:"✓";font-family:'JetBrains Mono',monospace;color:#7CC4FF;font-size:.85em}
+.qr{display:flex;align-items:center;gap:16px;border-bottom:none}
+.qr .box{width:200px;height:200px;display:flex;flex-shrink:0;background:#fff;padding:7px}
+.qr .box .ph{border-color:#9ED2FF;color:#081B45;border-radius:0;padding:4px}
+.qr p{margin:0;font-family:'JetBrains Mono',monospace;font-size:16px;text-transform:uppercase;letter-spacing:1px;color:#9ED2FF;line-height:1.4}
+.cierre{display:grid;grid-template-columns:auto 1fr;align-items:center;background:#7CC4FF;color:#081B45}
+.cierre>div{padding:20px 24px;display:flex;flex-direction:column;gap:4px}
+.cierre small{font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:2.5px;text-transform:uppercase}
+.cierre strong{font-family:'Space Grotesk',sans-serif;font-size:46px;line-height:1;letter-spacing:-1px;white-space:nowrap}
+.cierre strong span{font-weight:500;font-size:.7em;letter-spacing:0}
+.cierre .mail{border-left:2px solid rgba(8,27,69,.25);font-family:'JetBrains Mono',monospace;font-size:24px}
+.tabs{display:flex;align-items:flex-end;gap:4px;margin:0 -56px;padding:18px 56px 0;border-top:1px solid rgba(158,210,255,.35);background:#06163A}
+.tab{font-family:'JetBrains Mono',monospace;font-size:19px;padding:14px 22px;color:#9ED2FF;border:1px solid rgba(158,210,255,.35);border-bottom:none}
+.tab.on{background:#081B45;color:#fff;border-top:3px solid #7CC4FF}
+.tab.go{background:#1F8A4C;color:#fff;border-color:#1F8A4C;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px}
 
 </style>
 </head>
 <body>
 <div id="pieza">
 <div class="wrap">
-<div class="top"><img src="../assets/logo-uifce-blanco.webp" alt="UiFCE Coordinación"><span>Abierta</span></div>
-<div class="hero"><div class="txt">
-  <div class="kicker">Convocatoria pregrado · Facultad de Ciencias Económicas</div>
-  <div class="fx"><i>fx</i>=SI(eres_pregrado; "postúlate")</div><h1>Únete a nuestro <em>semestre</em></h1>
-  <div class="sub">Buscamos estudiantes auxiliares de pregrado de la Universidad Nacional de Colombia.</div>
-  <div class="num"><b>7</b><span>convocatorias<br>abiertas</span></div>
-</div><div class="mascota"><div class="ph"><svg viewBox="0 0 24 24" width="76" height="76" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><b>Espacio para la mascota</b><small>Reemplazar por assets/mascota.png</small></div></div></div>
-<div class="perfiles"><small>Perfiles que buscamos</small><div class="chips"><span>Ciencias Económicas</span><span>Ciencias</span><span>Ingeniería de Sistemas y Computación</span><span>Artes · preferiblemente diseño</span><span>Contaduría Pública</span></div></div>
-<div class="pie">
-  <div class="cierre"><small>Cierre de la convocatoria</small><strong>18/1/2027 <span>2:00:00 p. m.</span></strong><em>uniic_bog@unal.edu.co</em></div>
-  <div class="qr"><div class="box"><div class="ph"><b>QR</b><small>assets/qr.png</small></div></div><p>Escanea para ver las convocatorias</p></div>
+<div class="top"><img src="../assets/logo-uifce-blanco.webp" alt="UiFCE Coordinación"><span class="mono">Universidad Nacional de Colombia</span></div>
+<div class="fx mono"><b>fx</b><span>=SI(eres_<i>pregrado</i>;&nbsp;<i>"postúlate"</i>;&nbsp;<i>"Facultad de Ciencias Económicas"</i>)</span></div>
+<div class="titulo"><h1>Únete a nuestro <em>equipo</em></h1><div class="abierta">Abierta</div></div>
+<div class="grid">
+  <div class="h"></div><div class="h">A · Mascota</div><div class="h" style="border-right:none">B · Convocatoria pregrado</div>
+  <div class="rows"><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div><div>14</div></div>
+  <div class="masc"><div class="ph"><svg viewBox="0 0 24 24" width="76" height="76" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><b>Espacio para la mascota</b><small>Reemplazar por assets/mascota.png</small></div></div>
+  <div class="col">
+    <div class="cel num"><b>7</b><span>convocatorias<br>abiertas</span></div>
+    <div class="cel perf"><small>Perfiles que buscamos</small><ol><li>Ciencias Económicas</li><li>Ciencias</li><li>Ingeniería de Sistemas y Computación</li><li>Artes · preferiblemente diseño</li><li>Contaduría Pública</li></ol></div>
+    <div class="cel qr"><div class="box"><div class="ph qrph"><b>QR</b><small>assets/qr.png</small></div></div><p>Escanea para ver las convocatorias</p></div>
+  </div>
 </div>
-<div class="cta">Toca para ver las convocatorias <i>Hoja 2 →</i></div>
+<div class="cierre"><div><small>Cierre</small><strong>18/1/2027 <span>2:00:00 p. m.</span></strong></div><div class="mail"><small>Correo</small>uniic_bog@unal.edu.co</div></div>
+<div class="tabs"><span class="tab on">Portada</span><span class="tab go">Toca → Convocatorias</span></div>
 </div>
 <div class="base"><img class="banner" src="../assets/banner-institucional.png" alt="Banner institucional"></div>
 </div>
