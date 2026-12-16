@@ -1,0 +1,14 @@
+{
+  "name": "et-pieza-convocatoria",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "export": "node tools/export.mjs",
+    "export:2x": "node tools/export.mjs --scale 2"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}

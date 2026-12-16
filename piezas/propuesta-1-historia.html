@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080">
+<title>Convocatoria estudiantes auxiliares – Propuesta 1 · Historia / cartel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#d9dee8}
+#pieza{position:relative;width:1080px;height:1920px;overflow:hidden;display:flex;flex-direction:column}
+.banner{display:block;width:100%;height:auto}
+
+#pieza{background-color:#081B45;background-image:linear-gradient(rgba(124,196,255,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(124,196,255,.11) 1px,transparent 1px);background-size:120px 60px;background-position:56px 0;font-family:'Inter',system-ui,sans-serif;color:#fff}
+.mono{font-family:'JetBrains Mono',monospace}
+.wrap{flex:1;display:flex;flex-direction:column;padding:64px 56px 40px;gap:34px;min-height:0}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top img{width:270px;height:auto;display:block}
+.top span{font-size:14px;letter-spacing:1.5px;text-transform:uppercase;color:#9ED2FF}
+.fx{display:flex;height:54px;border:1px solid rgba(158,210,255,.45);background:rgba(8,27,69,.94)}
+.fx b{width:64px;display:flex;align-items:center;justify-content:center;font-style:italic;font-weight:500;color:#9ED2FF;border-right:1px solid rgba(158,210,255,.45);font-size:20px}
+.fx span{display:flex;align-items:center;padding-left:18px;font-size:20px;white-space:nowrap}
+.fx span i{font-style:normal;color:#7CC4FF}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:18px;letter-spacing:3px;text-transform:uppercase;color:#9ED2FF}
+.title{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:108px;line-height:.98;letter-spacing:-4px;margin-top:14px}
+.title em{font-style:normal;color:#7CC4FF;display:block}
+.estado{flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.abierta{background:#1F8A4C;color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;padding:12px 28px;display:flex;align-items:center;gap:14px;letter-spacing:1px;text-transform:uppercase;position:relative}
+.abierta:before{content:"";width:14px;height:14px;border-radius:50%;background:#B8F5CF;box-shadow:0 0 0 5px rgba(184,245,207,.3)}
+.chips{display:flex;gap:12px;flex-wrap:wrap}
+.chip{position:relative;background:#fff;color:#081B45;border:3px solid #1F8A4C;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:32px;padding:6px 20px;line-height:1.2}
+.chip:after{content:"";position:absolute;right:-8px;bottom:-8px;width:12px;height:12px;background:#1F8A4C;border:2px solid #081B45}
+.chip.alt{background:transparent;color:#fff;border-color:#7CC4FF}
+.chip.alt:after{background:#7CC4FF}
+.tabla{flex:1;display:flex;flex-direction:column;min-height:0;border:1px solid rgba(158,210,255,.5);background:rgba(8,27,69,.9)}
+.th,.tr{display:grid;grid-template-columns:44px 190px 300px 1fr}
+.th{background:rgba(158,210,255,.18);font-size:14px;letter-spacing:2px;text-transform:uppercase;color:#9ED2FF;height:44px}
+.th>div,.tr>div{padding:0 14px;display:flex;align-items:center;border-right:1px solid rgba(158,210,255,.28)}
+.th>div:last-child,.tr>div:last-child{border-right:none}
+.th>div:first-child,.tr>div:first-child{padding:0;justify-content:center;color:rgba(158,210,255,.75);background:rgba(158,210,255,.08)}
+.tr{flex:1;border-top:1px solid rgba(158,210,255,.28)}
+.tr:nth-child(even) .nom,.tr:nth-child(even) .prog,.tr:nth-child(even) .cod{background:rgba(124,196,255,.05)}
+.cod{font-size:19px;color:#9ED2FF;font-weight:500}
+.nom{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:25px;line-height:1.12;letter-spacing:-.3px}
+.prog{font-size:18px;line-height:1.35;color:#DCEBFF}
+.pie{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.pie>div{padding:22px 26px;display:flex;flex-direction:column;gap:6px;justify-content:center}
+.pie small{font-family:'JetBrains Mono',monospace;font-size:15px;letter-spacing:2.5px;text-transform:uppercase}
+.cierre{background:#7CC4FF;color:#081B45}
+.cierre strong{font-family:'Space Grotesk',sans-serif;font-size:46px;line-height:1.05;letter-spacing:-1px}
+.cierre strong span{font-weight:500;white-space:nowrap}
+.correo{border:1px solid rgba(158,210,255,.6);border-left:none;background:rgba(8,27,69,.94)}
+.correo small{color:#9ED2FF}
+.correo strong{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:27px;color:#fff}
+.base{background:#fff;padding:22px 0}
+
+</style>
+</head>
+<body>
+<div id="pieza">
+<div class="wrap">
+<div class="top"><img src="../assets/logo-uifce-blanco.webp" alt="UiFCE Coordinación"><span class="mono">Universidad Nacional de Colombia</span></div>
+<div class="fx mono"><b>fx</b><span>=CONVOCATORIA(<i>"Estudiante auxiliar"</i>;&nbsp;<i>"Pregrado"</i>;&nbsp;<i>"Abierta"</i>)</span></div>
+<div class="head">
+  <div>
+    <div class="kicker mono">Convocatorias · Facultad de Ciencias Económicas</div>
+    <div class="title">Estudiantes<em>auxiliares</em></div>
+  </div>
+  <div class="estado"><div class="abierta">Abierta</div></div>
+</div>
+<div class="chips"><span class="chip">Pregrado</span><span class="chip alt">Facultad de Ciencias Económicas</span></div>
+<div class="tabla">
+  <div class="th mono"><div>1</div><div>Código</div><div>Convocatoria</div><div>Programa curricular</div></div>
+<div class="tr"><div class="mono" style="font-size:14px">2</div><div class="cod mono">2026-C2438</div><div class="nom">Estudiante Auxiliar Junior General</div><div class="prog">Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.</div></div>
+<div class="tr"><div class="mono" style="font-size:14px">3</div><div class="cod mono">2026-C2437</div><div class="nom">Estudiante Auxiliar Junior Desarrollo</div><div class="prog">Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.</div></div>
+<div class="tr"><div class="mono" style="font-size:14px">4</div><div class="cod mono">2026-C2436</div><div class="nom">Estudiante Auxiliar Junior - Artes</div><div class="prog">Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia, preferiblemente diseño.</div></div>
+<div class="tr"><div class="mono" style="font-size:14px">5</div><div class="cod mono">2026-C2435</div><div class="nom">Estudiante Auxiliar Máster Desarrollo</div><div class="prog">Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.</div></div>
+<div class="tr"><div class="mono" style="font-size:14px">6</div><div class="cod mono">2026-C2434</div><div class="nom">Estudiante Auxiliar Máster Académico</div><div class="prog">Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.</div></div>
+<div class="tr"><div class="mono" style="font-size:14px">7</div><div class="cod mono">2026-C2433</div><div class="nom">Estudiante Auxiliar Líder de desarrollo</div><div class="prog">Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.</div></div>
+<div class="tr"><div class="mono" style="font-size:14px">8</div><div class="cod mono">2026-C2432</div><div class="nom">Estudiante Auxiliar Coordinación</div><div class="prog">Estudiante de Contaduría Pública de la Universidad Nacional de Colombia.</div></div>
+</div>
+<div class="pie">
+  <div class="cierre"><small>Cierre de la convocatoria</small><strong>18/1/2027<br><span>2:00:00 p. m.</span></strong></div>
+  <div class="correo"><small>Correo del responsable</small><strong>uniic_bog@unal.edu.co</strong></div>
+</div>
+</div>
+<div class="base"><img class="banner" src="../assets/banner-institucional.png" alt="Banner institucional: Unidad Informática Sede Bogotá, FCE Facultad de Ciencias Económicas, Universidad Nacional de Colombia"></div>
+</div>
+</body>
+</html>

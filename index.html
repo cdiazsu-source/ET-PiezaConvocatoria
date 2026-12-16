@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convocatoria estudiantes auxiliares · Comparar propuestas</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#EEF3FB;color:#00205F;font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+header{max-width:1500px;margin:0 auto;padding:28px 24px 8px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+h1{margin:0 0 6px;font-size:28px;letter-spacing:-.5px}
+p.lead{margin:0;max-width:720px;line-height:1.5;color:#1B4DB0}
+.toggle{display:flex;background:#fff;border:2px solid #00205F;border-radius:999px;padding:4px}
+.toggle button{border:0;background:transparent;color:#00205F;font:600 15px system-ui,sans-serif;padding:9px 18px;border-radius:999px;cursor:pointer}
+.toggle button.on{background:#00205F;color:#fff}
+main{max-width:1500px;margin:0 auto;padding:20px 24px 40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;align-items:start}
+.op{display:flex;flex-direction:column;gap:12px}
+.op h2{margin:0;font-size:20px;display:flex;align-items:center;gap:10px}
+.op h2 b{background:#00205F;color:#fff;border-radius:999px;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;font-size:15px}
+.op p{margin:0;color:#1B4DB0;font-size:14px;line-height:1.45;min-height:42px}
+.frame{position:relative;width:100%;overflow:hidden;background:#fff;border-radius:6px;box-shadow:0 10px 30px rgba(0,32,95,.18)}
+.frame iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;width:1080px}
+.op a{color:#003DA5;font-weight:600;font-size:14px}
+@media (max-width:900px){main{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Convocatoria · Estudiantes auxiliares: tres opciones</h1>
+    <p class="lead">Mismo contenido en las tres líneas gráficas de UiFCE. Cambia el formato para comparar feed (1080 × 1350) e historia (1080 × 1920). <a href="galeria.html">Ver galería de miniaturas</a>.</p>
+  </div>
+  <div class="toggle" role="group" aria-label="Formato">
+    <button type="button" data-f="feed" class="on">Feed 1080 × 1350</button>
+    <button type="button" data-f="historia">Historia 1080 × 1920</button>
+  </div>
+</header>
+<main>
+  <section class="op" data-n="1">
+    <h2><b>1</b>Hoja de cálculo</h2>
+    <p>Azul noche con cuadrícula, barra de fórmula y tabla de convocatorias. Space Grotesk + JetBrains Mono.</p>
+    <div class="frame"><iframe title="Opción 1 · Hoja de cálculo"></iframe></div>
+    <a target="_blank">Abrir a tamaño real ↗</a>
+  </section>
+  <section class="op" data-n="2">
+    <h2><b>2</b>Azul institucional</h2>
+    <p>Degradado azul con tarjetas blancas y acentos amarillo y cian. Ancizar Sans.</p>
+    <div class="frame"><iframe title="Opción 2 · Azul institucional"></iframe></div>
+    <a target="_blank">Abrir a tamaño real ↗</a>
+  </section>
+  <section class="op" data-n="3">
+    <h2><b>3</b>Corporativo limpio</h2>
+    <p>Cabecera azul con hoja blanca redondeada y filas en azul claro. Montserrat.</p>
+    <div class="frame"><iframe title="Opción 3 · Corporativo limpio"></iframe></div>
+    <a target="_blank">Abrir a tamaño real ↗</a>
+  </section>
+</main>
+<script>
+const alto = { feed: 1350, historia: 1920 };
+let formato = 'feed';
+function render() {
+  document.querySelectorAll('.op').forEach((op) => {
+    const src = `piezas/propuesta-${op.dataset.n}-${formato}.html`;
+    const frame = op.querySelector('.frame'), ifr = op.querySelector('iframe');
+    if (!ifr.src.endsWith(src)) ifr.src = src;
+    op.querySelector('a').href = src;
+    const s = frame.clientWidth / 1080;
+    ifr.style.height = alto[formato] + 'px';
+    ifr.style.transform = `scale(${s})`;
+    frame.style.height = Math.round(alto[formato] * s) + 'px';
+  });
+  document.querySelectorAll('.toggle button').forEach((b) => b.classList.toggle('on', b.dataset.f === formato));
+}
+document.querySelectorAll('.toggle button').forEach((b) => b.addEventListener('click', () => { formato = b.dataset.f; render(); }));
+addEventListener('resize', render);
+render();
+</script>
+</body>
+</html>
