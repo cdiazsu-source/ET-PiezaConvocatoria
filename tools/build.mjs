@@ -4,6 +4,7 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { meta, convocatorias, formatos } from './data.mjs';
+import { portada } from './portadas.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -238,10 +239,13 @@ mkdirSync(join(root, 'piezas'), { recursive: true });
 const cards = [];
 for (const p of propuestas) {
   for (const [f, dim] of Object.entries(formatos)) {
+    const pfile = `portada-${p.n}-${f}.html`;
+    writeFileSync(join(root, 'piezas', pfile), page({ title: `Convocatoria estudiantes auxiliares – Portada ${p.n} · ${dim.etiqueta}`, ...portada(root, p.n, f), w: dim.w, h: dim.h }));
     const file = `propuesta-${p.n}-${f}.html`;
     const t = p.fn(f);
     writeFileSync(join(root, 'piezas', file), page({ title: `Convocatoria estudiantes auxiliares – Propuesta ${p.n} · ${dim.etiqueta}`, ...t, w: dim.w, h: dim.h }));
     const tw = 300, sc = tw / dim.w;
+    cards.push(`<a class="card" href="piezas/${pfile}"><div class="thumb" style="width:${tw}px;height:${Math.round(dim.h * sc)}px"><iframe src="piezas/${pfile}" title="Portada ${p.n} · ${dim.etiqueta}" loading="lazy" tabindex="-1" style="width:${dim.w}px;height:${dim.h}px;transform:scale(${sc.toFixed(4)})"></iframe></div><span>Portada ${p.n} · ${p.nombre}</span><small>${dim.etiqueta} · ${dim.w} × ${dim.h} px</small></a>`);
     cards.push(`<a class="card" href="piezas/${file}"><div class="thumb" style="width:${tw}px;height:${Math.round(dim.h * sc)}px"><iframe src="piezas/${file}" title="Propuesta ${p.n} · ${dim.etiqueta}" loading="lazy" tabindex="-1" style="width:${dim.w}px;height:${dim.h}px;transform:scale(${sc.toFixed(4)})"></iframe></div><span>Propuesta ${p.n} · ${p.nombre}</span><small>${dim.etiqueta} · ${dim.w} × ${dim.h} px</small></a>`);
   }
 }
@@ -275,4 +279,4 @@ ${cards.join('\n')}
 </body>
 </html>
 `);
-console.log('Piezas generadas:', propuestas.length * Object.keys(formatos).length);
+console.log('Piezas generadas:', 2 * propuestas.length * Object.keys(formatos).length);

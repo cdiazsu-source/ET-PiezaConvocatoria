@@ -20,7 +20,8 @@ main{max-width:1500px;margin:0 auto;padding:20px 24px 40px;display:grid;grid-tem
 .op p{margin:0;color:#1B4DB0;font-size:14px;line-height:1.45;min-height:42px}
 .frame{position:relative;width:100%;overflow:hidden;background:#fff;border-radius:6px;box-shadow:0 10px 30px rgba(0,32,95,.18)}
 .frame iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;width:1080px}
-.op a{color:#003DA5;font-weight:600;font-size:14px}
+.op a{color:#003DA5;font-weight:600;font-size:14px;margin-bottom:10px}
+.tag{align-self:flex-start;background:#00205F;color:#fff;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-top:4px}
 @media (max-width:900px){main{grid-template-columns:1fr}}
 </style>
 </head>
@@ -28,7 +29,7 @@ main{max-width:1500px;margin:0 auto;padding:20px 24px 40px;display:grid;grid-tem
 <header>
   <div>
     <h1>Convocatoria · Estudiantes auxiliares: tres opciones</h1>
-    <p class="lead">Mismo contenido en las tres líneas gráficas de UiFCE. Cambia el formato para comparar feed (1080 × 1350) e historia (1080 × 1920). <a href="galeria.html">Ver galería de miniaturas</a>.</p>
+    <p class="lead">Mismo contenido en las tres líneas gráficas de UiFCE. Cada opción es un carrusel: portada que invita a deslizar y luego las convocatorias. Cambia el formato para comparar feed (1080 × 1350) e historia (1080 × 1920). <a href="galeria.html">Ver galería de miniaturas</a>.</p>
   </div>
   <div class="toggle" role="group" aria-label="Formato">
     <button type="button" data-f="feed" class="on">Feed 1080 × 1350</button>
@@ -39,31 +40,44 @@ main{max-width:1500px;margin:0 auto;padding:20px 24px 40px;display:grid;grid-tem
   <section class="op" data-n="1">
     <h2><b>1</b>Hoja de cálculo</h2>
     <p>Azul noche con cuadrícula, barra de fórmula y tabla de convocatorias. Space Grotesk + JetBrains Mono.</p>
-    <div class="frame"><iframe title="Opción 1 · Hoja de cálculo"></iframe></div>
-    <a target="_blank">Abrir a tamaño real ↗</a>
+    <span class="tag">Pieza 1 · Portada</span>
+    <div class="frame" data-tipo="portada"><iframe title="Opción 1 · Portada"></iframe></div>
+    <a target="_blank" data-tipo="portada">Abrir portada a tamaño real ↗</a>
+    <span class="tag">Pieza 2 · Convocatorias</span>
+    <div class="frame" data-tipo="propuesta"><iframe title="Opción 1 · Convocatorias"></iframe></div>
+    <a target="_blank" data-tipo="propuesta">Abrir convocatorias a tamaño real ↗</a>
   </section>
   <section class="op" data-n="2">
     <h2><b>2</b>Azul institucional</h2>
     <p>Degradado azul con tarjetas blancas y acentos amarillo y cian. Ancizar Sans.</p>
-    <div class="frame"><iframe title="Opción 2 · Azul institucional"></iframe></div>
-    <a target="_blank">Abrir a tamaño real ↗</a>
+    <span class="tag">Pieza 1 · Portada</span>
+    <div class="frame" data-tipo="portada"><iframe title="Opción 2 · Portada"></iframe></div>
+    <a target="_blank" data-tipo="portada">Abrir portada a tamaño real ↗</a>
+    <span class="tag">Pieza 2 · Convocatorias</span>
+    <div class="frame" data-tipo="propuesta"><iframe title="Opción 2 · Convocatorias"></iframe></div>
+    <a target="_blank" data-tipo="propuesta">Abrir convocatorias a tamaño real ↗</a>
   </section>
   <section class="op" data-n="3">
     <h2><b>3</b>Corporativo limpio</h2>
     <p>Cabecera azul con hoja blanca redondeada y filas en azul claro. Montserrat.</p>
-    <div class="frame"><iframe title="Opción 3 · Corporativo limpio"></iframe></div>
-    <a target="_blank">Abrir a tamaño real ↗</a>
+    <span class="tag">Pieza 1 · Portada</span>
+    <div class="frame" data-tipo="portada"><iframe title="Opción 3 · Portada"></iframe></div>
+    <a target="_blank" data-tipo="portada">Abrir portada a tamaño real ↗</a>
+    <span class="tag">Pieza 2 · Convocatorias</span>
+    <div class="frame" data-tipo="propuesta"><iframe title="Opción 3 · Convocatorias"></iframe></div>
+    <a target="_blank" data-tipo="propuesta">Abrir convocatorias a tamaño real ↗</a>
   </section>
 </main>
 <script>
 const alto = { feed: 1350, historia: 1920 };
 let formato = 'feed';
 function render() {
-  document.querySelectorAll('.op').forEach((op) => {
-    const src = `piezas/propuesta-${op.dataset.n}-${formato}.html`;
-    const frame = op.querySelector('.frame'), ifr = op.querySelector('iframe');
+  document.querySelectorAll('.op .frame').forEach((frame) => {
+    const op = frame.closest('.op'), tipo = frame.dataset.tipo;
+    const src = `piezas/${tipo}-${op.dataset.n}-${formato}.html`;
+    const ifr = frame.querySelector('iframe');
     if (!ifr.src.endsWith(src)) ifr.src = src;
-    op.querySelector('a').href = src;
+    op.querySelector(`a[data-tipo="${tipo}"]`).href = src;
     const s = frame.clientWidth / 1080;
     ifr.style.height = alto[formato] + 'px';
     ifr.style.transform = `scale(${s})`;
